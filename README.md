@@ -7,8 +7,8 @@ Here are some ideas to get you started:
 
 - 🔭 I’m currently working on this GitHub project for my class, INFO591 on Data and Digital Curation
 - 🌱 I’m currently learning how to use GitHub
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about my half-marathon training. 
+- 🤔 I’m looking for help with working with metadata. 
+- 💬 Ask me about my half-marathon training. I'm running the Rocky Run in Philadelphia on my birthday. 
 - 😄 Pronouns: She/Her
-- ⚡ Fun fact: I have a cat named Bear
+- ⚡ Fun fact: I have a cat named Bear. He recently learned how to use the bedside lamp.
 -->
