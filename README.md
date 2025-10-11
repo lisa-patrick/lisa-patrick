@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hi, I'm Lisa!
 # About Me
 - 🔭 I’m currently working on this GitHub project for my class, INFO591 on Data and Digital Curation
 - 🌱 I’m currently learning how to use GitHub
