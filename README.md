@@ -8,6 +8,6 @@
 - 🐈‍⬛ Fun fact: I have a cat named ==Bear==. He recently learned how to use the bedside lamp.
 - ✨ I'm also interested in learning more about metadata and apply it at work. 
 ### Repository Topics I Searched 
-[ONIX Parser] (https://github.com/SchumacherFM/OnixParser))
-[Information Literacy Modules] (https://github.com/MarquetteRML/information-literacy-modules)
+* [The ONIX Parser Repo](https://github.com/SchumacherFM/OnixParser)
+* [The Information Literacy Repo](https://github.com/MarquetteRML/information-literacy-modules)
 
