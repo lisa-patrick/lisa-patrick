@@ -7,7 +7,7 @@
 - 😄 Pronouns: She/Her
 - 🐈‍⬛ Fun fact: I have a cat named ==Bear==. He recently learned how to use the bedside lamp.
 - ✨ I'm also interested in learning more about metadata and apply it at work. 
-### Repositoy Topics I Searched 
+### Repository Topics I Searched 
 For repositories on ONIX, go to [ONIX XML] (https://github.com/search?q=onix-xml&type=repositories)
 For repositories on Information Literacy, go to [Information Literacy] (https://github.com/search?q=information-literacy&type=repositories)
 
